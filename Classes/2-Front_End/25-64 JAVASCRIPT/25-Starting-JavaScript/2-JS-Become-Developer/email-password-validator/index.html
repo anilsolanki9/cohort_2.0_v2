@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <form autocomplete="off">
+        <div class="form-field" id="email-field">
+          <input type="text" id="email" placeholder="email" required autocomplete="off" />
+          <small class="error" id="email-error">Email has some error</small>
+        </div>
+
+        <div class="form-field" id="password-field">
+          <input type="password" id="password" placeholder="password" required minlength="4" autocomplete="off" />
+          <small class="error" id="password-error">Password has some error</small>
+        </div>
+
+        <input type="submit" value="Submit" />
+      </form>
+      <h2 id="output">Output Appears Here</h2>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

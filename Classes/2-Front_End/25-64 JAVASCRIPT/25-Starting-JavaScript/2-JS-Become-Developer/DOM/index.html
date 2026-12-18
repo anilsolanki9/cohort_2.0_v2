@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      .hulu {
+        color: red;
+        background-color: yellow;
+        font-size: 4rem;
+      }
+
+      /* img */
+      .banner {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .highlight {
+        background-color: orange;
+        color: green;
+      }
+
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      main {
+        width: 100%;
+        min-height: 100vh;
+        background-color: #222;
+
+        padding: 20px;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        width: 30%;
+        gap: 10px;
+      }
+      input {
+        outline: none;
+        border: none;
+        background-color: #444;
+        color: white;
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        border-radius: 5px;
+        outline: 2px solid transparent;
+        cursor: pointer;
+        transition: all ease 0.3s;
+      }
+
+      input:focus {
+        outline-color: #3fbb89;
+      }
+
+      input[type="submit"] {
+        outline: none;
+        background-color: #3fbb89;
+      }
+
+      input[type="submit"]:active {
+        scale: 0.96;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 400px;
+        gap: 1rem;
+        margin-top: 2rem;
+      }
+
+      .card {
+        background-color: black;
+        color: white;
+        border: 2px solid black;
+        overflow: hidden;
+        border-radius: 0.5rem;
+
+        display: flex;
+        flex-direction: column;
+        height: 400px;
+      }
+
+      .card img {
+        width: 100%;
+        max-height: 80%;
+        flex: 1;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .card .content {
+        height: 20%;
+        padding: 0.5rem 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: center;
+      }
+
+      h2 {
+        text-transform: capitalize;
+      }
+
+      #email {
+        color: #666;
+      }
+
+      /* input {
+        display: none;
+      }
+
+      #btn {
+        padding: 1rem 2rem;
+        background-color: rgb(0, 163, 98);
+        color: white;
+        border-radius: 10px;
+        font-weight: 700;
+
+        transition: all ease 0.3s;
+        cursor: pointer;
+        user-select: none;
+      }
+
+      #btn:hover {
+        background-color: rgb(0, 111, 67);
+      }
+
+      #btn:active {
+        scale: 0.95;
+      } */
+      /* 
+      h1 {
+        color: #666;
+        font-size: 10rem;
+        font-weight: 100;
+        user-select: none;
+      } */
+    </style>
+  </head>
+  <body>
+    <!-- <h1 class="big-heading" id="abcd1">Heyy! Kaise ho ?</h1>
+    <h1 class="big-heading" id="abcd2">Heyy! Kaise ho ?</h1>
+    <h1 class="big-heading" id="abcd3">Heyy! Kaise ho ?</h1> -->
+
+    <!-- <a href="#">Download Now</a> -->
+
+    <!-- <img src="" width="400" alt="" /> -->
+
+    <!-- <a href="https://www.google.com">Download now</a> -->
+
+    <!-- Dynamic DOM Manipulation -->
+    <!-- <div>
+      <h1>Hey kaise ho 1</h1>
+      <h1>Hey kaise ho 2</h1>
+      <h1>Hey kaise ho 3</h1>
+    </div> -->
+
+    <!-- Task 1 -->
+    <!-- <h1>Hey kaise ho</h1>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus veritatis rerum qui soluta beatae sunt, fuga aliquid error iste corporis quibusdam adipisci in magni rem ducimus temporibus.
+      Libero, dicta. Illo!
+    </p> -->
+
+    <!-- Task 2 -->
+    <!-- <ul>
+      <li>Aloo</li>
+      <li>Matar</li>
+      <li>Paneer</li>
+      <li>PattaGobhi</li>
+      <li>FoolGobhi</li>
+    </ul> -->
+
+    <!-- Task 3 -->
+    <!-- <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quos fugiat dolor voluptates odit fugit magni vitae quaerat molestias porro ad, nisi vel architecto recusandae. Commodi temporibus neque
+      ipsa pariatur animi!
+    </p> -->
+
+    <!-- <img src="https://images.unsplash.com/photo-1796714575706-8b9313837195?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="" /> -->
+
+    <!-- Task 4 -->
+    <!-- <a href="">Download Now</a> -->
+
+    <!-- Task 5 -->
+    <!-- <div title="Hey">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error harum, quos saepe, eum ullam officiis nihil debitis animi temporibus quae expedita officia sapiente. Exercitationem, commodi vel
+      debitis harum iusto fuga!
+    </div> -->
+
+    <!-- Task 6  -->
+    <!-- <button disabled>Click Me</button> -->
+
+    <!-- <ul>
+      <li>Aloo</li>
+      <li>Matar</li>
+      <li>Paneer</li>
+      <li>PattaGobhi</li>
+      <li>FoolGobhi</li>
+    </ul> -->
+
+    <!-- Task 8 -->
+    <!-- <div>
+      <h2>Hello i am a Div</h2>
+      <p>This is my details. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Perferendis aliquid aspernatur sunt vel expedita laborum voluptatem. Ut laboriosam nemo quo?</p>
+    </div> -->
+
+    <!-- Task 9 -->
+    <!-- <ul>
+      <li>Aloo</li>
+      <li>Matar</li>
+      <li>Paneer</li>
+      <li>PattaGobhi</li>
+      <li>FoolGobhi</li>
+    </ul> -->
+
+    <!-- <h2>First</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, sapiente.</p>
+    <hr />
+    <h2>Second</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem cum saepe dolorum dolor, rerum vero? Molestiae sint laboriosam ex libero!</p>
+    <hr />
+    <h2>Third</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, mollitia. Ipsum, dolores!</p> -->
+
+    <!-- Events handling -->
+    <!-- <h1>Apple</h1>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis officia placeat aut ut magni debitis aliquam repellendus, eligendi odio mollitia.</p>
+    <input type="text" name="" id="" placeholder="name" /> -->
+
+    <!-- <h1>Select Your Device</h3>
+    <select name="" id="">
+      <option selected disabled>Choose Your Device</option>
+      <option value="samsung">Samsung</option>
+      <option value="oppo">Oppo</option>
+      <option value="apple">Apple</option>
+      <option value="xiaomi">Xiaomi</option>
+      <option value="vivo">Vivo</option>
+    </select> -->
+
+    <!-- <div id="main">
+      <h1>a</h1>
+    </div> -->
+
+    <!-- <div id="main">
+      <input id="file-inp" type="file" name="" id="" />
+      Custom Input BTN
+      <div id="btn">Upload File</div>
+    </div> -->
+
+    <main>
+      <!-- <form action="">
+        <input type="text" name="" id="" placeholder="name" />
+        <input type="text" name="" id="" placeholder="age" />
+        <input type="text" name="" id="" placeholder="email" />
+        <input type="text" name="" id="" placeholder="profile-pic" />
+        <input type="submit" value="Submit" />
+      </form> -->
+
+      <!-- <div class="cards"> -->
+      <!-- <div class="card">
+          <img src="https://plus.unsplash.com/premium_vector-1732356540932-18564bf0783d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="" />
+          <div class="content">
+            <h2><span id="name">name</span> | <span id="age">age</span></h2>
+            <p id="email">email</p>
+          </div>
+        </div> -->
+      <!-- </div> -->
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

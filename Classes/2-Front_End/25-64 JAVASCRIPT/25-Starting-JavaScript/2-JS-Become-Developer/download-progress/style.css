@@ -1,0 +1,53 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #1b1e25;
+  color: #d6dae3;
+  font-family: Arial, Helvetica, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.glass-card {
+  background-color: #383e4d;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.566);
+}
+
+.glass-card .progress-container {
+  width: 20rem;
+  background-color: gray;
+  height: 1rem;
+  border-radius: 50px;
+  margin-top: 1rem;
+  margin-bottom: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-container .progress-bar {
+  width: 0%;
+  height: 100%;
+  border-radius: 50px;
+  background-color: rgb(131, 163, 244);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
