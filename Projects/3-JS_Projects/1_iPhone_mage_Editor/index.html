@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>iPhone | Photo editor</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 class="brand"><span class="brand-mark"></span>iPhone | Photo Editor</h1>
+
+      <div class="actions">
+        <label class="btn">
+          <i class="ri-folder-image-line"></i><span>Open photo</span>
+          <input type="file" name="image-input" id="image-input" class="visually-hidden" />
+        </label>
+        <button type="button" id="reset-btn" class="btn btn-quiet"><i class="ri-arrow-go-back-line"></i><span>Reset</span></button>
+        <button type="button" id="download-btn" class="btn btn-primary"><i class="ri-download-2-line"></i><span>Export PNG</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="stage" aria-label="Photo preview">
+        <div id="placeholder">
+          <i class="ri-image-add-line"></i>
+          <p>Open a photo to start editing</p>
+          <small>Your photo never leaves your device.</small>
+        </div>
+        <canvas id="image-canvas"></canvas>
+      </section>
+
+      <aside class="inspector" aria-label="Editing tools">
+        <nav class="tabs">
+          <label><input type="radio" name="tool" id="tab-looks" class="visually-hidden" checked /><i class="ri-film-line"></i>Looks</label>
+          <label><input type="radio" name="tool" id="tab-light" class="visually-hidden" /><i class="ri-sun-line"></i>Light</label>
+          <label><input type="radio" name="tool" id="tab-color" class="visually-hidden" /><i class="ri-palette-line"></i>Color</label>
+          <label><input type="radio" name="tool" id="tab-detail" class="visually-hidden" /><i class="ri-focus-3-line"></i>Detail</label>
+        </nav>
+
+        <div class="tool-body">
+          <div id="adjustments"></div>
+          <div id="filters"></div>
+        </div>
+      </aside>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

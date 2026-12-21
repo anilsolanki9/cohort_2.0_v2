@@ -1,0 +1,460 @@
+@use "sass:color";
+
+// ---------- Tokens ----------
+// Greys are fully neutral so the UI never tints how you see the photo
+$black: #0c0c0c;
+$stage: #141414;
+$panel: #1c1c1c;
+$raised: #272727;
+$line: #313131;
+$text: #ededed;
+$muted: #989898;
+$amber: #7f35f8;
+
+$panel-width: 340px;
+$mobile: 800px;
+
+// Used by script.js for the active filter
+:root {
+  --accent-primary: #{$amber};
+  --bg-hover: #332c1e;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+  background: $black;
+  color: $text;
+  font:
+    14px/1.4 "Instrument Sans",
+    system-ui,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+// ---------- Top bar ----------
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: $panel;
+  border-bottom: 1px solid $black;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  font-stretch: 80%;
+
+  &-mark {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: $amber;
+    box-shadow: 0 0 14px rgba($amber, 0.7);
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 6px;
+  background: $raised;
+  color: $text;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+
+  i {
+    font-size: 17px;
+  }
+
+  &:hover {
+    background: $line;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+
+  &:focus-visible,
+  &:focus-within {
+    outline: 2px solid $amber;
+    outline-offset: 2px;
+  }
+
+  &-quiet {
+    background: transparent;
+    color: $muted;
+  }
+
+  &-primary {
+    background: $amber;
+    color: $black;
+
+    &:hover {
+      background: color.mix(white, $amber, 18%);
+    }
+  }
+}
+
+// ---------- Layout ----------
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) $panel-width;
+  min-height: 0;
+}
+
+.stage {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  background: $stage;
+}
+
+#image-canvas {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  max-width: calc(100% - 48px);
+  max-height: calc(100% - 48px);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+
+#placeholder {
+  position: absolute;
+  inset: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  border: 1px dashed #3d3d3d;
+  border-radius: 4px;
+  cursor: pointer;
+
+  i {
+    font-size: 44px;
+    color: $amber;
+  }
+
+  p {
+    font-size: 22px;
+    font-weight: 600;
+    font-stretch: 85%;
+  }
+
+  small {
+    color: $muted;
+    font-size: 13px;
+  }
+
+  &:hover {
+    border-color: $amber;
+  }
+}
+
+// ---------- Inspector ----------
+.inspector {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: $panel;
+  border-left: 1px solid $black;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid $line;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 12px 0 10px;
+    color: $muted;
+    font-size: 12px;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+
+    i {
+      font-size: 20px;
+    }
+
+    &:hover {
+      color: $text;
+    }
+
+    &:has(:checked) {
+      color: $amber;
+      border-bottom-color: $amber;
+    }
+
+    &:has(:focus-visible) {
+      outline: 2px solid $amber;
+      outline-offset: -4px;
+    }
+  }
+}
+
+.tool-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px;
+  scrollbar-width: thin;
+  scrollbar-color: $line transparent;
+}
+
+// Tools are locked until a photo is open
+body:has(#placeholder:not([style*="none"])) {
+  .tool-body,
+  #reset-btn,
+  #download-btn {
+    opacity: 0.35;
+    pointer-events: none;
+  }
+}
+
+// ---------- Tabs: show only the matching controls (no JS needed) ----------
+body:has(#tab-looks:checked) #adjustments,
+body:not(:has(#tab-looks:checked)) #filters {
+  display: none;
+}
+
+// Slider order from script.js: 1-7 light, 8-11 color, 12-14 detail
+body:has(#tab-light:checked) .adjustment:nth-child(n + 8),
+body:has(#tab-color:checked) .adjustment:not(:nth-child(n + 8):nth-child(-n + 11)),
+body:has(#tab-detail:checked) .adjustment:nth-child(-n + 11) {
+  display: none;
+}
+
+// ---------- Sliders ----------
+#adjustments {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.adjustment {
+  --track: linear-gradient(#4a4a4a, #4a4a4a);
+
+  &-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+    font-weight: 500;
+
+    output {
+      color: $muted;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  input {
+    display: block;
+    width: 100%;
+    height: 24px;
+    appearance: none;
+    background: transparent;
+    cursor: ew-resize;
+
+    &:focus-visible {
+      outline: none;
+    }
+
+    &::-webkit-slider-runnable-track {
+      height: 4px;
+      border-radius: 2px;
+      background: var(--track);
+    }
+
+    &::-moz-range-track {
+      height: 4px;
+      border-radius: 2px;
+      background: var(--track);
+    }
+
+    &::-webkit-slider-thumb {
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      margin-top: -6px;
+      border: 3px solid $text;
+      border-radius: 50%;
+      background: $panel;
+    }
+
+    &::-moz-range-thumb {
+      width: 10px;
+      height: 10px;
+      border: 3px solid $text;
+      border-radius: 50%;
+      background: $panel;
+    }
+
+    &:active::-webkit-slider-thumb,
+    &:focus-visible::-webkit-slider-thumb {
+      border-color: $amber;
+    }
+
+    &:focus-visible::-moz-range-thumb {
+      border-color: $amber;
+    }
+  }
+
+  // Tracks that preview what the control does
+  &:has(#exposure),
+  &:has(#brightness) {
+    --track: linear-gradient(90deg, #111, #eee);
+  }
+
+  &:has(#saturation),
+  &:has(#vibrance) {
+    --track: linear-gradient(90deg, #777, #8a7f6a, #c9a13b, #d9553f);
+  }
+
+  &:has(#warmth) {
+    --track: linear-gradient(90deg, #3f7fd6, #777, #e8a33a);
+  }
+
+  &:has(#tint) {
+    --track: linear-gradient(90deg, #3fae62, #777, #c4529e);
+  }
+}
+
+// ---------- Looks: film swatches ----------
+#filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 6px 6px 8px;
+  border-radius: 6px;
+  background: $raised;
+  color: $text;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+
+  // Little landscape: sun, ridge, sky
+  &::before {
+    content: "";
+    height: 68px;
+    border-radius: 3px;
+    background: radial-gradient(circle at 72% 34%, #ffe7ad 0 9px, transparent 10px), linear-gradient(168deg, transparent 62%, #2f4a3a 63%), linear-gradient(#4f8fc9, #e9b98a);
+  }
+
+  &:hover::before {
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $text;
+    outline-offset: 2px;
+  }
+}
+
+$looks: (
+  "Vivid": saturate(1.6) contrast(1.1),
+  "VividWarm": saturate(1.5) sepia(0.3),
+  "VividCool": saturate(1.4) hue-rotate(15deg),
+  "Dramatic": contrast(1.5) brightness(0.85) saturate(0.8),
+  "DramaticWarm": contrast(1.4) brightness(0.85) sepia(0.4),
+  "DramaticCool": contrast(1.4) brightness(0.85) hue-rotate(20deg) saturate(0.8),
+  "Mono": grayscale(1) contrast(1.15),
+  "Silvertone": grayscale(1) brightness(1.15),
+  "Noir": grayscale(1) contrast(1.8) brightness(0.75),
+  "Fade": contrast(0.7) brightness(1.15) saturate(0.8),
+  "Vintage": sepia(0.65) contrast(0.9),
+);
+
+@each $name, $effect in $looks {
+  .filter[data-filter="#{$name}"]::before {
+    filter: #{$effect};
+  }
+}
+
+// ---------- Mobile ----------
+@media (max-width: $mobile) {
+  main {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) 44%;
+  }
+
+  .inspector {
+    border-left: 0;
+    flex-direction: column-reverse; // tabs within thumb reach
+  }
+
+  .tabs {
+    border-top: 1px solid $line;
+    border-bottom: 0;
+  }
+
+  .brand {
+    font-size: 0; // keep just the mark
+  }
+
+  .btn-quiet span,
+  .btn-primary span {
+    display: none;
+  }
+
+  // One swipeable row of looks
+  #filters {
+    display: flex;
+    overflow-x: auto;
+    padding: 3px;
+  }
+
+  .filter {
+    flex: 0 0 110px;
+  }
+}
