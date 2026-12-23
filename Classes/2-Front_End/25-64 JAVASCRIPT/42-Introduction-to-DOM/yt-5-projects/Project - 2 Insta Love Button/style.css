@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(darkcyan, darkseagreen);
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#card {
+  width: 400px;
+  height: 500px;
+  background-color: white;
+  border-radius: 20px;
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+}
+
+#card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+}
+
+#like-container {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+
+#like-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  width: 70px;
+  height: 70px;
+  pointer-events: none;
+
+  will-change: transform, opacity;
+}
+
+#like-icon.like-animation {
+  animation: like 1s linear 1 forwards;
+}
+
+@keyframes like {
+  0% {
+    opacity: 0;
+    top: 70%;
+    transform: translate(-50%, -50%) scale(0) rotate(0deg);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.2) rotate(45deg);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.2) rotate(-45deg);
+  }
+  70% {
+    opacity: 1;
+    transform: translate(calc(-50% - 40px), -50%) scale(1) rotate(60deg);
+  }
+  85% {
+    opacity: 1;
+    transform: translate(calc(-50% + 40px), -50%) scale(1) rotate(-60deg);
+  }
+  100% {
+    opacity: 0;
+    top: 0;
+    transform: translate(calc(-50%), -100%) scale(0) rotate(0deg);
+  }
+}
+
+#like-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: 11;
+  font-size: 3rem;
+  color: white;
+  filter: drop-shadow(0 0 1px black);
+  margin-right: 1rem;
+  margin-bottom: 1rem;
+  transition: all ease 0.1s;
+  cursor: pointer;
+
+  .ri-heart-3-line {
+    display: initial;
+  }
+  .ri-heart-3-fill {
+    display: none;
+    color: rgb(255, 0, 72);
+  }
+
+  &:hover {
+    scale: 1.1;
+  }
+  &:active {
+    scale: 0.95;
+  }
+}
+
+#like-btn.liked {
+  .ri-heart-3-line {
+    display: none;
+  }
+  .ri-heart-3-fill {
+    display: initial;
+  }
+}
+
+/*  */
+
+#like-icon {
+  opacity: 0;
+}
+
+.floating-heart {
+  position: absolute;
+  width: 85px;
+  height: 85px;
+  left: 50%;
+  top: 50%;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
