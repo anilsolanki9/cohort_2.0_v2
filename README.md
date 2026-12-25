@@ -128,7 +128,8 @@ Instead of continuing from my previous repository, I chose to restart the entire
 12. ALVY Studio Website (Task) | (Repo) https://github.com/anilsolanki9/ALVY-website-studio-page-clone | (Live) https://anilsolanki9.github.io/ALVY-website-studio-page-clone/
 13. Flutter Ecosystem | (Repo) https://github.com/anilsolanki9/Flutter-website-ecosystem-webpage | (Live) https://anilsolanki9.github.io/Flutter-website-ecosystem-webpage
 14. Light - The Metaverse Explorer Webpage | (Repo) https://github.com/anilsolanki9/Light-Metaverse-explorer-Webpage | (Live) https://anilsolanki9.github.io/Light-Metaverse-explorer-Webpage/
-15. iPhone - Photo Editor | (Repo) https://github.com/anilsolanki9/iPhone-Photo-Editor/settings/pages | (Live) https://anilsolanki9.github.io/iPhone-Photo-Editor/
+15. iPhone - Photo Editor | (Repo) https://github.com/anilsolanki9/iPhone-Photo-Editor/ | (Live) https://anilsolanki9.github.io/iPhone-Photo-Editor/
+16. VS Code Color Picker | (Repo) https://github.com/anilsolanki9/VS-Color-Picker | (Live) https://anilsolanki9.github.io/VS-Color-Picker/
 
 ---
 
