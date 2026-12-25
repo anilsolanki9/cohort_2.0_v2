@@ -1,0 +1,47 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  background-color: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+button {
+  position: absolute;
+  z-index: 10;
+  padding: 10px 20px;
+  background-color: rgb(39, 210, 130);
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  &:active {
+    scale: 0.9;
+  }
+}
+
+spaN {
+  position: absolute;
+  z-index: 9;
+}
