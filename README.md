@@ -130,6 +130,8 @@ Instead of continuing from my previous repository, I chose to restart the entire
 14. Light - The Metaverse Explorer Webpage | (Repo) https://github.com/anilsolanki9/Light-Metaverse-explorer-Webpage | (Live) https://anilsolanki9.github.io/Light-Metaverse-explorer-Webpage/
 15. iPhone - Photo Editor | (Repo) https://github.com/anilsolanki9/iPhone-Photo-Editor/ | (Live) https://anilsolanki9.github.io/iPhone-Photo-Editor/
 16. VS Code Color Picker | (Repo) https://github.com/anilsolanki9/VS-Color-Picker | (Live) https://anilsolanki9.github.io/VS-Color-Picker/
+17. Sidcup Gold Family Club Website | (Repo) https://github.com/anilsolanki9/sidcup-gold-family | (Live) https://anilsolanki9.github.io/sidcup-gold-family/
+18. Snake Game | (Repo) https://github.com/anilsolanki9/snake-game/settings/ | (Live) https://anilsolanki9.github.io/snake-game/
 
 ---
 

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="./assets/snake-new.png" type="image/png" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <div id="stats">
+          <div class="info capsule">Highest Score: <span id="highest-score">0</span></div>
+          <div class="info capsule">Score: <span class="score">0</span></div>
+          <div class="info capsule">Time: <span class="time">00:00</span></div>
+        </div>
+        <div class="board"></div>
+      </section>
+
+      <div class="modal">
+        <div id="start-game" class="card">
+          <img src="./assets/snake-new.png" alt="" />
+          <p class="subtitle">Eat ⁜ Grow ⁜ Servive</p>
+          <h2>Use <span class="box capsule"> Arrow keys</span> to move &</h2>
+          <div>Eat the <span> </span> to grow and score</div>
+          <h3>Avoid walls and your own tail !!</h3>
+          <button class="capsule btn btn-start">Start Game</button>
+          <h4>Best Score: <span>_</span></h4>
+        </div>
+
+        <div id="game-over" class="card">
+          <img src="./assets/snake-new.png" alt="" />
+          <p class="subtitle">Game Over</p>
+          <div class="score-time">
+            <div class="score capsule">
+              <p>Score</p>
+              <h4>_</h4>
+            </div>
+            <div class="time capsule">
+              <p>Time</p>
+              <h4>__:__</h4>
+            </div>
+          </div>
+          <div class="best capsule">
+            <p>Best</p>
+            <h4>_</h4>
+          </div>
+          <button class="btn btn-restart">Play Again</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
