@@ -18,4 +18,61 @@ body {
 main {
   width: 100%;
   min-height: 100vh;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  width: 300px;
+  height: 500px;
+  padding: 1rem;
+  background-color: rgb(50, 50, 50);
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    filter: saturate(0);
+    transition: all ease 0.3s;
+  }
+
+  &:hover {
+    img {
+      filter: saturate(1);
+    }
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  p {
+    letter-spacing: 1.1px;
+    opacity: 0.6;
+  }
+
+  .tags {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    span {
+      line-height: 1;
+      display: inline-block;
+      padding: 5px 10px;
+      background-color: rgb(64, 72, 83);
+      border: 2px solid rgb(0, 217, 255);
+      border-radius: 50px;
+    }
+  }
 }
