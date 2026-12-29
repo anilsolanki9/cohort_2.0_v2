@@ -132,6 +132,7 @@ Instead of continuing from my previous repository, I chose to restart the entire
 16. VS Code Color Picker | (Repo) https://github.com/anilsolanki9/VS-Color-Picker | (Live) https://anilsolanki9.github.io/VS-Color-Picker/
 17. Sidcup Gold Family Club Website | (Repo) https://github.com/anilsolanki9/sidcup-gold-family | (Live) https://anilsolanki9.github.io/sidcup-gold-family/
 18. Snake Game | (Repo) https://github.com/anilsolanki9/snake-game/settings/ | (Live) https://anilsolanki9.github.io/snake-game/
+19. Online Piano Project | (Repo) https://github.com/anilsolanki9/Online-Piano-Project | (Live) https://anilsolanki9.github.io/Online-Piano-Project/
 
 ---
 
