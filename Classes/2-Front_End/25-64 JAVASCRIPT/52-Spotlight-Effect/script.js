@@ -17,27 +17,26 @@ h2.addEventListener("mouseenter", () => {
     let str = text
       .split("")
       .map((char, idx) => {
-        if (idx < iteration) {
+        if (iteration > idx) {
           return char;
         } else {
-          return characters.split("")[Math.floor(Math.random() * 53)];
+          return characters.split("")[Math.floor(Math.random() * characters.length)];
         }
       })
       .join("");
 
-    h2.innerText = str;
-
+    h2.textContent = str;
     iteration += 0.2;
     console.log(iteration / 0.2);
   }, 50);
 
   h2.classList.add("animate");
 
-  setTimeout(function () {
-    clearInterval(intrval);
-  });
-
-  setTimeout(function () {
-    h2.classList.remove("animate");
-  }, text.length * 100);
+  setTimeout(
+    function () {
+      h2.classList.remove("animate");
+      clearInterval(intrval);
+    },
+    text.length * 5 * 55,
+  );
 });
