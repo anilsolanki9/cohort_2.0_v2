@@ -1,16 +1,106 @@
-# 🚀 Cohort 2.0 V2
+# 🚀 Cohort 2.0 — My Web Development Journey
 
-A fresh restart of my **Sheryians Coding School - Cohort 2.0** journey.
+### From learning fundamentals to building real-world projects.
 
-My original Cohort 2.0 repository was discontinued due to unforeseen interruptions. Rather than continuing with an incomplete repository, I decided to restart the entire course from **Day 1**, following the latest curriculum and maintaining a cleaner, more organized codebase.
+This repository represents my restarted journey through [**Sheryians Coding School – Cohort 2.0**](https://www.sheryians.com/).
 
-This repository documents my complete learning journey—from fundamentals to full-stack development—with class code, projects, notes, and assignments.
+After an interruption in my original learning journey, I decided to start again from Day 1 with a fresh repository, improved organization, and a stronger commitment to understanding concepts and building things independently.
+
+It is a growing collection of my **learning, experiments, assignments, and practical projects** — documenting my progress from frontend fundamentals towards full-stack development and DSA.
 
 ---
 
-## 📂 Repository Structure
+## 👨‍💻 About This Repository
 
+|                   |                                                                |
+| ----------------- | -------------------------------------------------------------- |
+| **Course**        | Sheryians Coding School – Cohort 2.0                           |
+| **Focus**         | Web Development & DSA                                          |
+| **Approach**      | Learn → Practice → Build → Improve                             |
+| **Repository**    | [cohort_2.0_v2](https://github.com/anilsolanki9/cohort_2.0_v2) |
+| **Maintained by** | [Anil Solanki](https://github.com/anilsolanki9)                |
+
+### 🧭 Learning Roadmap
+
+```text
+Fundamentals
+    ↓
+HTML & CSS
+    ↓
+JavaScript
+    ↓
+React & Frontend Development
+    ↓
+Backend Development
+    ↓
+Data Structures & Algorithms
+    ↓
+Advanced Projects & Beyond
 ```
+
+_The journey is ongoing. New topics, experiments, and projects are continuously added._
+
+---
+
+## 🛠️ Technologies & Tools
+
+Technologies and tools explored throughout the learning journey.
+
+**Development Technologies**
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=html,css,sass,js,tailwind,react,vite,nodejs,express,mongodb"
+    alt="Technologies"
+  />
+</p>
+
+**Development Tools**
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" alt="Git, GitHub, VS Code, Postman and Vercel" />
+</p>
+
+---
+
+## 💻 Projects & Implementations
+
+A growing collection of practical projects built during my learning journey. Each project represents an opportunity to apply concepts, experiment with ideas, and improve my development skills.
+
+**Explore the projects, inspect the source code, and try the live implementations.**
+
+### 🌟 Project Showcase
+
+|  #  | Project                          |                                      Source Code                                      |                                    Live Preview                                     |
+| :-: | -------------------------------- | :-----------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------: |
+| 01  | Simple Portfolio Website         |      [GitHub ↗](https://github.com/anilsolanki9/simple-practice-resume-website)       |      [Live ↗](https://anilsolanki9.github.io/simple-practice-resume-website/)       |
+| 02  | Ghost World Entry Gate           |          [GitHub ↗](https://github.com/anilsolanki9/ghost_world_entry_task)           |          [Live ↗](https://anilsolanki9.github.io/ghost_world_entry_task/)           |
+| 03  | Animated Eye                     |               [GitHub ↗](https://github.com/anilsolanki9/animated-eye)                |               [Live ↗](https://anilsolanki9.github.io/animated-eye/)                |
+| 04  | Spider-Man Sticky Cards          |          [GitHub ↗](https://github.com/anilsolanki9/spider-man-sticky-cards)          |          [Live ↗](https://anilsolanki9.github.io/spider-man-sticky-cards/)          |
+| 05  | Van Heusen Sweaters Landing Page |  [GitHub ↗](https://github.com/anilsolanki9/webpage-design-CSS-Absolute-task-day-14)  |  [Live ↗](https://anilsolanki9.github.io/webpage-design-CSS-Absolute-task-day-14/)  |
+| 06  | Washing Company Landing Page     | [GitHub ↗](https://github.com/anilsolanki9/washing-company-landing-page-task-project) | [Live ↗](https://anilsolanki9.github.io/washing-company-landing-page-task-project/) |
+| 07  | Nothing Phone 1 UI Clone         |           [GitHub ↗](https://github.com/anilsolanki9/nothing-phone-1-clone)           |           [Live ↗](https://anilsolanki9.github.io/nothing-phone-1-clone/)           |
+| 08  | Apple Website UI Clone           |        [GitHub ↗](https://github.com/anilsolanki9/Apple-website-ui-clone-task)        |        [Live ↗](https://anilsolanki9.github.io/Apple-website-ui-clone-task/)        |
+| 09  | Flexbox User Cards               |      [GitHub ↗](https://github.com/anilsolanki9/css-flexbox-layout-task5-day-15)      |      [Live ↗](https://anilsolanki9.github.io/css-flexbox-layout-task5-day-15/)      |
+| 10  | NFT Marketplace Landing Page     |    [GitHub ↗](https://github.com/anilsolanki9/NFT-selling-landing-page-ui-project)    |    [Live ↗](https://anilsolanki9.github.io/NFT-selling-landing-page-ui-project/)    |
+| 11  | Marvel Superheroes Poster        |            [GitHub ↗](https://github.com/anilsolanki9/poster-task-project)            |            [Live ↗](https://anilsolanki9.github.io/poster-task-project/)            |
+| 12  | ALVY Studio Website              |      [GitHub ↗](https://github.com/anilsolanki9/ALVY-website-studio-page-clone)       |      [Live ↗](https://anilsolanki9.github.io/ALVY-website-studio-page-clone/)       |
+| 13  | Flutter Ecosystem                |     [GitHub ↗](https://github.com/anilsolanki9/Flutter-website-ecosystem-webpage)     |     [Live ↗](https://anilsolanki9.github.io/Flutter-website-ecosystem-webpage/)     |
+| 14  | Light – Metaverse Explorer       |     [GitHub ↗](https://github.com/anilsolanki9/Light-Metaverse-explorer-Webpage)      |     [Live ↗](https://anilsolanki9.github.io/Light-Metaverse-explorer-Webpage/)      |
+| 15  | iPhone Photo Editor              |            [GitHub ↗](https://github.com/anilsolanki9/iPhone-Photo-Editor)            |            [Live ↗](https://anilsolanki9.github.io/iPhone-Photo-Editor/)            |
+| 16  | VS Code Color Picker             |              [GitHub ↗](https://github.com/anilsolanki9/VS-Color-Picker)              |              [Live ↗](https://anilsolanki9.github.io/VS-Color-Picker/)              |
+| 17  | Sidcup Golf Family Website       |            [GitHub ↗](https://github.com/anilsolanki9/sidcup-gold-family)             |            [Live ↗](https://anilsolanki9.github.io/sidcup-gold-family/)             |
+| 18  | Snake Game                       |                [GitHub ↗](https://github.com/anilsolanki9/snake-game)                 |                [Live ↗](https://anilsolanki9.github.io/snake-game/)                 |
+| 19  | Online Piano                     |           [GitHub ↗](https://github.com/anilsolanki9/Online-Piano-Project)            |           [Live ↗](https://anilsolanki9.github.io/Online-Piano-Project/)            |
+| 20  | Instagram Reels Section          |          [GitHub ↗](https://github.com/anilsolanki9/instagram-reels-section)          |          [Live ↗](https://anilsolanki9.github.io/instagram-reels-section/)          |
+
+_This showcase will continue to grow as more projects are completed._
+
+<details> 
+<summary><strong>📁 Explore the Repository Structure</strong>
+</summary>
+
+```text
 Cohort_2.0_V2/
 │
 ├── Classes/
@@ -23,124 +113,57 @@ Cohort_2.0_V2/
 │   ├── 6-Aptitude_&_Reasoning/
 │   ├── 7_Hackathon_1/
 │   ├── 8-Creative_Frontend_Animations/
-│   └── 9-Reasources/
+│   ├── 9-Reasources/
+│   └── ...
 │
 ├── Projects/
+│   ├── 1-HTML_Project/
+│   ├── 2-CSS_Projects/
+│   ├── 3-JS_Projects/
+│   └── ...
 │
 └── README.md
 ```
 
----
+_The structure is representative and will expand as new course modules and projects are added._
 
-## 📚 What You'll Find
+</details>
 
-### 📖 Classes
-
-Contains all lecture code, practice files, notes, and assignments organized according to the course modules.
-
-### 💻 Projects
-
-Contains standalone projects built throughout the cohort, ranging from beginner-level to advanced full-stack applications.
+[📂 Explore All Projects](./Projects/) · [📚 Explore Class Materials](./Classes/)
 
 ---
 
-## 🛠 Tech Stack
+## 📈 Progress & Growth
 
-### Frontend
+This repository is continuously evolving as I explore new technologies, solve problems, and build more projects.
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Tailwind CSS
-- React
-- Vite
+**What started as a course repository is becoming a record of my development journey.**
 
-### Backend
+- 📖 Learning and documenting new concepts.
+- 🧩 Practicing programming and problem-solving.
+- 💡 Experimenting with creative frontend implementations.
+- 💻 Building interactive and functional projects.
+- 🚀 Exploring full-stack development.
+- 📚 Strengthening DSA fundamentals.
 
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-
-### Tools
-
-- Git
-- GitHub
-- VS Code
-- Postman
-- Render
-- Vercel
+_More modules, folders, assignments, and projects will be added as the journey progresses._
 
 ---
 
-## 🎯 Goals
+## 🎯 The Goal
 
-- Complete the Cohort 2.0 curriculum from scratch.
-- Write clean, maintainable code.
-- Build every project independently.
-- Practice Data Structures & Algorithms regularly.
-- Document my learning process.
-- Continuously improve my development skills.
+To become a developer who doesn't just know the syntax, but understands how things work, thinks through problems, and can turn ideas into functional products.
 
 ---
 
-## 📈 Progress
+<div align="center">
 
-This repository is updated regularly as I progress through the course.
+### ⭐ Every project is progress. Every commit is a step forward.
 
-Each module will include:
+**Restarting wasn't going backwards. It was choosing to build a stronger foundation.**
 
-- ✅ Class Code
-- ✅ Practice Exercises
-- ✅ Assignments
-- ✅ Projects
-- ✅ Notes (where applicable)
+### [Anil Solanki](https://github.com/anilsolanki9)
 
----
+[GitHub Profile](https://github.com/anilsolanki9) · [Explore Repository](https://github.com/anilsolanki9/cohort_2.0_v2)
 
-## ⭐ Why "V2"?
-
-This is Version 2 of my Cohort 2.0 repository.
-
-Instead of continuing from my previous repository, I chose to restart the entire learning journey with:
-
-- Better organization
-- Cleaner code
-- Updated concepts
-- Improved projects
-- Consistent documentation
-
----
-
-# Projects
-
-1. Simple Portfolio Website | (Repo) https://github.com/anilsolanki9/simple-practice-resume-website | (Live) https://anilsolanki9.github.io/simple-practice-resume-website/
-2. Ghost World Entry Gate | (Repo) https://github.com/anilsolanki9/ghost_world_entry_task | (Live) https://anilsolanki9.github.io/ghost_world_entry_task/
-3. Animated Eye | (Repo) https://github.com/anilsolanki9/animated-eye | (Live) https://anilsolanki9.github.io/animated-eye/
-4. Spiderman sticky character cards | (Repo) https://github.com/anilsolanki9/spider-man-sticky-cards/ | (Live) https://anilsolanki9.github.io/spider-man-sticky-cards/
-5. Sweaters Van Heusen Landing Page | (Repo) https://github.com/anilsolanki9/webpage-design-CSS-Absolute-task-day-14 | (Live) https://anilsolanki9.github.io/webpage-design-CSS-Absolute-task-day-14/
-6. Washing Company Landing Page | (Repo) https://github.com/anilsolanki9/washing-company-landing-page-task-project | (Live) https://anilsolanki9.github.io/washing-company-landing-page-task-project/
-7. Nothing Phone 1 Website UI Clone | (Repo) https://github.com/anilsolanki9/nothing-phone-1-clone/ | (Live) https://anilsolanki9.github.io/nothing-phone-1-clone/
-8. Apple Website UI Clone | (Repo) https://github.com/anilsolanki9/Apple-website-ui-clone-task | (Live) https://anilsolanki9.github.io/Apple-website-ui-clone-task/
-9. User cards Flexbox Task | (Repo) https://github.com/anilsolanki9/css-flexbox-layout-task5-day-15 | (Live) https://anilsolanki9.github.io/css-flexbox-layout-task5-day-15/
-10. NFT-selling-landing-page-ui-project | (Repo) https://github.com/anilsolanki9/NFT-selling-landing-page-ui-project | (Live) https://anilsolanki9.github.io/NFT-selling-landing-page-ui-project/
-11. Marvel Superheros Poster Grow (Task) | (Repo) https://github.com/anilsolanki9/poster-task-project | (Live) https://anilsolanki9.github.io/poster-task-project/
-12. ALVY Studio Website (Task) | (Repo) https://github.com/anilsolanki9/ALVY-website-studio-page-clone | (Live) https://anilsolanki9.github.io/ALVY-website-studio-page-clone/
-13. Flutter Ecosystem | (Repo) https://github.com/anilsolanki9/Flutter-website-ecosystem-webpage | (Live) https://anilsolanki9.github.io/Flutter-website-ecosystem-webpage
-14. Light - The Metaverse Explorer Webpage | (Repo) https://github.com/anilsolanki9/Light-Metaverse-explorer-Webpage | (Live) https://anilsolanki9.github.io/Light-Metaverse-explorer-Webpage/
-15. iPhone - Photo Editor | (Repo) https://github.com/anilsolanki9/iPhone-Photo-Editor/ | (Live) https://anilsolanki9.github.io/iPhone-Photo-Editor/
-16. VS Code Color Picker | (Repo) https://github.com/anilsolanki9/VS-Color-Picker | (Live) https://anilsolanki9.github.io/VS-Color-Picker/
-17. Sidcup Gold Family Club Website | (Repo) https://github.com/anilsolanki9/sidcup-gold-family | (Live) https://anilsolanki9.github.io/sidcup-gold-family/
-18. Snake Game | (Repo) https://github.com/anilsolanki9/snake-game/settings/ | (Live) https://anilsolanki9.github.io/snake-game/
-19. Online Piano Project | (Repo) https://github.com/anilsolanki9/Online-Piano-Project | (Live) https://anilsolanki9.github.io/Online-Piano-Project/
-20. Insta Reel Section | (Repo) https://github.com/anilsolanki9/instagram-reels-section | (Live) https://anilsolanki9.github.io/instagram-reels-section/
-
----
-
-## 📜 License
-
-This repository is created for educational purposes.
-
----
-
-> **"Every expert was once a beginner. Restarting is not starting over—it's starting stronger." 🚀**
+</div>

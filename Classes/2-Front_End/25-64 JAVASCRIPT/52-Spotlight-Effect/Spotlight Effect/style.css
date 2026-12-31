@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --x: 300px;
+  --y: 300px;
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url(https://images.unsplash.com/photo-1631641551473-fbe46919289d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+  background-size: cover;
+  background-position: center;
+}
+
+.error-page {
+  display: fixed;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(400px at var(--x) var(--y), transparent, black);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.error-page h1 {
+  font-size: 4.5rem;
+  color: white;
+  text-shadow: 0 0 10px white;
+}
+.error-page h1 span {
+  opacity: 0.6;
+}
+.error-page p {
+  color: white;
+}
+.error-page button {
+  padding: 0.7rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 550;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}/*# sourceMappingURL=style.css.map */
